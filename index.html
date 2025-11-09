@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salman Khan - Frontend Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css\styles.css">
+</head>
+
+<body class="dark-mode">
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <div class="logo">Salman Khan</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-sun"></i>
+                    </button>
+                </li>
+            </ul>
+            <button class="mobile-theme-toggle" id="mobileThemeToggle">
+                <i class="fas fa-sun"></i>
+            </button>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home">
+        <div class="home-content">
+            <div class="home-text">
+                <h1>Salman Khan</h1>
+                <h2>Frontend Developer</h2>
+                <p>I create beautiful, responsive, and user-friendly web experiences using modern technologies.
+                    Passionate about clean code and intuitive design.</p>
+                <div class="home-buttons">
+                    <a href="#contact" class="btn btn-primary">Hire Me</a>
+                    <a href="assets\Salman Khan CV.pdf" class="btn btn-secondary" target="_blank">Download CV</a>
+                </div>
+            </div>
+            <div class="home-image">
+                <div class="profile-pic-container">
+                    <div class="glowing-border"></div>
+                    <div class="profile-pic">
+                        <img src="assets\my pics\WhatsApp Image 2025-11-07 at 20.21.30_59031eb9.jpg" alt="Salman Khan"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <div class="about-image">
+                <img src="assets\my pics\WhatsApp Image 2025-11-07 at 20.21.30_59031eb9.jpg" alt="Salman Khan"
+                    style="width: 100%; height: 400px; object-fit: cover; border-radius: 10px; box-shadow: var(--shadow);">
+            </div>
+            <div class="about-text">
+                <h3>Hello! I'm Salman Khan</h3>
+                <p>I'm a passionate <strong>Frontend Engineer</strong> who loves crafting modern, responsive, and
+                    visually engaging web experiences..</p>
+                <p>I enjoy bringing ideas to life through clean design, efficient code, and smooth user interactions.
+                    Alongside frontend development, I’m also an <strong>IoT enthusiast</strong>, fascinated by how smart
+                    technologies can connect the digitaland physical worlds.</p>
+                <p>I’m constantly learning, experimenting, and pushing myself to build solutions that feel both
+                    functional and delightful.
+                </p>
+                <div style="margin-top: 2rem;">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2 class="section-title">My Services</h2>
+        <div class="services-grid">
+            <!-- Service 1 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3>Frontend Development</h3>
+                <p>Building responsive, modern websites using HTML, CSS, JavaScript and modern frameworks. Creating
+                    user-friendly interfaces with clean code.</p>
+                <div class="service-features">
+                    <span><i class="fas fa-check"></i> Responsive Design</span>
+                    <span><i class="fas fa-check"></i> Modern UI/UX</span>
+                    <span><i class="fas fa-check"></i> Cross-browser Compatible</span>
+                    <span><i class="fas fa-check"></i> Performance Optimized</span>
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-palette"></i>
+                </div>
+                <h3>UI/UX Design</h3>
+                <p>Creating intuitive and visually appealing user interfaces using Figma. Focus on user experience and
+                    modern design principles.</p>
+                <div class="service-features">
+                    <span><i class="fas fa-check"></i> Wireframing</span>
+                    <span><i class="fas fa-check"></i> Prototyping</span>
+                    <span><i class="fas fa-check"></i> User Research</span>
+                    <span><i class="fas fa-check"></i> Design Systems</span>
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3>Responsive Web Design</h3>
+                <p>Ensuring websites look and function perfectly on all devices - from desktop to mobile. Mobile-first
+                    approach implementation.</p>
+                <div class="service-features">
+                    <span><i class="fas fa-check"></i> Mobile-First</span>
+                    <span><i class="fas fa-check"></i> Flexible Layouts</span>
+                    <span><i class="fas fa-check"></i> Touch-Friendly</span>
+                    <span><i class="fas fa-check"></i> Fast Loading</span>
+                </div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-wrench"></i>
+                </div>
+                <h3>Website Maintenance</h3>
+                <p>Regular updates, bug fixes, and performance optimization for existing websites. Keeping your site
+                    secure
+                    and up-to-date.</p>
+                <div class="service-features">
+                    <span><i class="fas fa-check"></i> Bug Fixes</span>
+                    <span><i class="fas fa-check"></i> Performance Tuning</span>
+                    <span><i class="fas fa-check"></i> Security Updates</span>
+                    <span><i class="fas fa-check"></i> Content Updates</span>
+                </div>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-microchip"></i>
+                </div>
+                <h3>IoT Solutions</h3>
+                <p>Developing smart IoT devices and solutions. Integrating hardware with software for innovative
+                    applications.</p>
+                <div class="service-features">
+                    <span><i class="fas fa-check"></i> Sensor Integration</span>
+                    <span><i class="fas fa-check"></i> Device Programming</span>
+                    <span><i class="fas fa-check"></i> Data Monitoring</span>
+                    <span><i class="fas fa-check"></i> Automation</span>
+                </div>
+            </div>
+
+            <!-- Service 6 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <h3>Consultation</h3>
+                <p>Providing expert advice on web development projects, technology stack selection, and best practices
+                    for
+                    your digital presence.</p>
+                <div class="service-features">
+                    <span><i class="fas fa-check"></i> Tech Stack Advice</span>
+                    <span><i class="fas fa-check"></i> Project Planning</span>
+                    <span><i class="fas fa-check"></i> Code Review</span>
+                    <span><i class="fas fa-check"></i> Best Practices</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-container">
+            <div class="skill-category">
+                <h3>Frontend Technologies</h3>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>HTML</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>CSS</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>JavaScript</span>
+                        <span>70%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="70"></div>
+                    </div>
+                </div>
+                <!-- <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Vue.js</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80"></div>
+                    </div>
+                </div> -->
+            </div>
+
+            <div class="skill-category">
+                <h3>Programming Languages</h3>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>C++</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>JavaScriptt</span>
+                        <span>70%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="70"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Python</span>
+                        <span>50%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="50"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>Tools</h3>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>VS Code</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="95"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Git/GitHub</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85"></div>
+                    </div>
+                </div>
+                <!-- <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Responsive Design</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80"></div>
+                    </div>
+                </div> -->
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Figma</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="75"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="assets\projects pics\calculator pic.PNG" alt="E-Commerce Website"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="project-content">
+                    <h3>UOSWABI GPA Calculator</h3>
+                    <p>A tool for students to calculate GPA/CGPA easily</p>
+                </div>
+                <div class="project-overlay">
+                    <h3>UOSWABI GPA Calculator</h3>
+                    <p>Full-stack functional tool for students with user authentication to calculate their GPAs easily.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://salmankhansaim.github.io/UOS-GPA-CALCULATOR/index.html" class="btn btn-primary"
+                            target="_blank">Live Demo</a>
+                        <a href="#" class="btn btn-secondary">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="assets\projects pics\scholarship hub pic.PNG" alt="Task Management App"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="project-content">
+                    <h3>Scholarship Hub</h3>
+                    <p>A place where students find Prestigious Opportunities</p>
+                </div>
+                <div class="project-overlay">
+                    <h3>Scholarship Hub</h3>
+                    <p>Scholarship Hub is a website where students can find the Scholarships, Internships, Fellowships
+                        and Online Courses all in one place.</p>
+                    <div class="project-links">
+                        <a href="https://salmankhansaim.github.io/scholar/" class="btn btn-primary" target="_blank">Live
+                            Demo</a>
+                        <a href="#" class="btn btn-secondary">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 4 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="assets\projects pics\Login pic.PNG" alt="Task Management App"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="project-content">
+                    <h3>Login/Sign up UI design</h3>
+                    <p>Modern Login/Sign up interface for mobile apps</p>
+                </div>
+                <div class="project-overlay">
+                    <h3>Login/Sign up UI design</h3>
+                    <p>A neat and clean, modern and attractive Login/Sign up user interface for mobile app users.</p>
+                    <div class="project-links">
+                        <a href="https://www.figma.com/proto/vr4utq7FLsdjFUmneR0cxP/LOGIN-SIGN-UP-PAGE?page-id=0%3A1&node-id=1-87&viewport=225%2C61%2C0.55&t=KEKtq8QKEOjFBp5A-1&scaling=scale-down&content-scaling=fixed"
+                            class="btn btn-primary" target="_blank">Live Demo</a>
+                        <!-- <a href="#" class="btn btn-secondary">GitHub</a> -->
+                    </div>
+                </div>
+            </div>
+            <!-- Project 4 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="assets\projects pics\task management tool pic.PNG" alt="Task Management App"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="project-content">
+                    <h3>Task Management Tool UI Design</h3>
+                    <p>Simple User Interface for Task Management Tool</p>
+                </div>
+                <div class="project-overlay">
+                    <h3>Task Management Tool UI</h3>
+                    <p>a neat and clean UI Design for Task Management Tool with Top Bar, Sidebar and Add Task Form.</p>
+                    <div class="project-links">
+                        <a href="https://www.figma.com/proto/RHbePpu5zlXdgRGZl9X4SA/TASK-MANAGEMENT-TOOL?page-id=0%3A1&node-id=1-3&viewport=122%2C208%2C0.1&t=wEYTMDDcpygGSOwP-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A3"
+                            class="btn btn-primary">Live Demo</a>
+                        <!-- <a href="#" class="btn btn-secondary">GitHub</a> -->
+                    </div>
+                </div>
+            </div>
+            <!-- Project 5 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="assets/projects/project-2.jpg" alt="Task Management App"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="project-content">
+                    <h3>Task Management App</h3>
+                    <p>Drag & drop task manager with real-time updates</p>
+                </div>
+                <div class="project-overlay">
+                    <h3>Task Management App</h3>
+                    <p>Built with Vue.js and Firebase. Features include task categorization, due dates, and
+                        collaborative
+                        workspaces.</p>
+                    <div class="project-links">
+                        <a href="#" class="btn btn-primary">Live Demo</a>
+                        <a href="#" class="btn btn-secondary">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="assets\projects pics\WhatsApp Image 2025-09-30 at 20.45.48_cd60bb66.jpg"
+                        alt="Weather Dashboard" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="project-content">
+                    <h3>Water Angel</h3>
+                    <p>An IoT Project which helps in the water Monitoring</p>
+                </div>
+                <div class="project-overlay">
+                    <h3>Water Angel</h3>
+                    <p>Water Angel is an IoT Device which automatically on/off water pump based on water level and also
+                        tells us about the quality of water to overcome diseases.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://drive.google.com/drive/folders/1m1wu9MRFWO1R9jiaNWpHBeaoDy0tGHff?usp=sharing"
+                            class="btn btn-primary" target="_blank">Live Demo</a>
+                        <a href="#" class="btn btn-secondary">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications">
+        <h2 class="section-title">My Certifications</h2>
+        <div class="certifications-container">
+            <div class="certifications-track" id="certificationsTrack">
+                <!-- Your 6 Original Certificates (NO DUPLICATES NEEDED) -->
+                <!-- Certificate 1 -->
+                <div class="certification-card">
+                    <div class="certificate-image">
+                        <img src="assets\cerificates pics\local web development.jpg" alt="React Developer Certificate"
+                            onerror="this.style.display='none'; this.parentNode.innerHTML='<i class=\'fas fa-certificate\' style=\'font-size: 3rem; color: var(--primary-color);\'></i>';">
+                    </div>
+                    <h3>Web Development Baics</h3>
+                    <p>DEN - 2025</p>
+                    <div class="certification-details">
+                        <p>A basic touch to web technologies including HTML, CSS and JavaScript.</p>
+                    </div>
+                </div>
+
+                <!-- Certificate 2 -->
+                <div class="certification-card">
+                    <div class="certificate-image">
+                        <img src="assets\cerificates pics\Web Development.jpg" alt="Frontend Development Certificate"
+                            onerror="this.style.display='none'; this.parentNode.innerHTML='<i class=\'fas fa-certificate\' style=\'font-size: 3rem; color: var(--primary-color);\'></i>';">
+                    </div>
+                    <h3>Frontend Development</h3>
+                    <p>Coursera - 2025</p>
+                    <div class="certification-details">
+                        <p>Comprehensive frontend development course covering HTML, CSS and JavaScript.</p>
+                    </div>
+                </div>
+
+                <!-- Certificate 3 -->
+                <div class="certification-card">
+                    <div class="certificate-image">
+                        <img src="assets\cerificates pics\AI for Web Developers.jpg" alt="JavaScript Certificate"
+                            onerror="this.style.display='none'; this.parentNode.innerHTML='<i class=\'fas fa-certificate\' style=\'font-size: 3rem; color: var(--primary-color);\'></i>';">
+                    </div>
+                    <h3>AI For Web Developers</h3>
+                    <p>Coursera - 2025</p>
+                    <div class="certification-details">
+                        <p>A detailed course on how web developers can utilize AI Tools to increase productivity.</p>
+                    </div>
+                </div>
+
+                <!-- Certificate 4 -->
+                <div class="certification-card">
+                    <div class="certificate-image">
+                        <img src="assets\cerificates pics\javascript for beginners.jpg"
+                            alt="Web Development Certificate"
+                            onerror="this.style.display='none'; this.parentNode.innerHTML='<i class=\'fas fa-certificate\' style=\'font-size: 3rem; color: var(--primary-color);\'></i>';">
+                    </div>
+                    <h3>JavaScript for Beginners</h3>
+                    <p>SimpliLearn - 2025</p>
+                    <div class="certification-details">
+                        <p>Full basic course for beginners who want to learn JavaScript.</p>
+                    </div>
+                </div>
+
+                <!-- Certificate 5 -->
+                <div class="certification-card">
+                    <div class="certificate-image">
+                        <img src="assets\cerificates pics\generative ai.jpg" alt="UI/UX Design Certificate"
+                            onerror="this.style.display='none'; this.parentNode.innerHTML='<i class=\'fas fa-certificate\' style=\'font-size: 3rem; color: var(--primary-color);\'></i>';">
+                    </div>
+                    <h3>Generative AI</h3>
+                    <p>SimpliLearn - 2025</p>
+                    <div class="certification-details">
+                        <p>This course discuss basics of Generative AI and where it can be used to increase
+                            productivity.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Certificate 6 -->
+                <div class="certification-card">
+                    <div class="certificate-image">
+                        <img src="assets\cerificates pics\IoT.jpg" alt="TypeScript Certificate"
+                            onerror="this.style.display='none'; this.parentNode.innerHTML='<i class=\'fas fa-certificate\' style=\'font-size: 3rem; color: var(--primary-color);\'></i>';">
+                    </div>
+                    <h3>IoT Course</h3>
+                    <p>Coursera - 2025</p>
+                    <div class="certification-details">
+                        <p>Aadvanced IoT concepts including how micro-processors, sensors and IoT devices works.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-content">
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/salman-khan-saim?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                    class="social-link" target="_blank">
+                    <i class="fab fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-twitter"></i>
+                    <span>Twitter</span>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+                <a href="mailto:salmankhan.pk211@gmail.com" class="social-link" target="_blank">
+                    <i class="fas fa-envelope"></i>
+                    <span>salmankhan.pk211@gmail.com</span>
+                </a>
+                <a href="tel: 03137700673" class="social-link">
+                    <i class="fas fa-phone"></i>
+                    <span>+92 3137700673</span>
+                </a>
+            </div>
+            <form class="contact-form" action="https://formspree.io/f/xpwkapvo" method="POST">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+
+                <!-- Formspree Configuration -->
+                <input type="hidden" name="_next" value="https://yourportfolio.com#contact">
+                <input type="hidden" name="_subject" value="New Message from SAIM's Portfolio">
+
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="quick-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <p>&copy; 2024 Salman Khan. All rights reserved.</p>
+    </footer>
+
+    <script src="js\script.js"></script>
+</body>
+
+</html>
